@@ -1,0 +1,320 @@
+<?xml version="1.0" ?>
+<ipxact:design xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014" xmlns:lattice="http://www.latticesemi.com/lattice" xmlns:lsccip="http://www.latticesemi.com/XMLSchema/Radiant/ip">
+    <ipxact:vendor>microfpga.com</ipxact:vendor>
+    <ipxact:library>User</ipxact:library>
+    <ipxact:name>hyper</ipxact:name>
+    <ipxact:version>1.0.1</ipxact:version>
+    <ipxact:componentInstances>
+        <ipxact:componentInstance>
+            <ipxact:instanceName>openmbmc_ahb_inst</ipxact:instanceName>
+            <ipxact:componentRef library="User" name="OpenMBMC" vendor="microfpga.com" version="1.0.1">
+                <ipxact:configurableElementValues>
+                    <ipxact:configurableElementValue referenceId="G_DEVICE">0</ipxact:configurableElementValue>
+                </ipxact:configurableElementValues>
+            </ipxact:componentRef>
+        </ipxact:componentInstance>
+    </ipxact:componentInstances>
+    <ipxact:adHocConnections>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ahb_resetn</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ahb_resetn"/>
+                <ipxact:externalPortReference portRef="ahb_resetn"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ahb_clock</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ahb_clock"/>
+                <ipxact:externalPortReference portRef="ahb_clock"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.hyper_clock</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="hyper_clock"/>
+                <ipxact:externalPortReference portRef="hyper_clock"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ahb_haddr.31:0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ahb_haddr">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+                <ipxact:externalPortReference portRef="ahb_haddr">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ahb_hwrite</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ahb_hwrite"/>
+                <ipxact:externalPortReference portRef="ahb_hwrite"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ahb_hsize.2:0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ahb_hsize">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>2</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+                <ipxact:externalPortReference portRef="ahb_hsize">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>2</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ahb_hburst.2:0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ahb_hburst">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>2</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+                <ipxact:externalPortReference portRef="ahb_hburst">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>2</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ahb_hmastlock</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ahb_hmastlock"/>
+                <ipxact:externalPortReference portRef="ahb_hmastlock"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ahb_hprot.3:0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ahb_hprot">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>3</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+                <ipxact:externalPortReference portRef="ahb_hprot">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>3</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ahb_htrans.1:0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ahb_htrans">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>1</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+                <ipxact:externalPortReference portRef="ahb_htrans">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>1</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ahb_hwdata.31:0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ahb_hwdata">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+                <ipxact:externalPortReference portRef="ahb_hwdata">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ahb_hrdata.31:0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ahb_hrdata">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+                <ipxact:externalPortReference portRef="ahb_hrdata">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ahb_hreadyout</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ahb_hreadyout"/>
+                <ipxact:externalPortReference portRef="ahb_hreadyout"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ahb_hready</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ahb_hready"/>
+                <ipxact:externalPortReference portRef="ahb_hready"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ahb_hsel</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ahb_hsel"/>
+                <ipxact:externalPortReference portRef="ahb_hsel"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ahb_hresp</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ahb_hresp"/>
+                <ipxact:externalPortReference portRef="ahb_hresp"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.cs_n</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="cs_n"/>
+                <ipxact:externalPortReference portRef="cs_n"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ck</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ck"/>
+                <ipxact:externalPortReference portRef="ck"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.ck_n</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="ck_n"/>
+                <ipxact:externalPortReference portRef="ck_n"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.rwds</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="rwds"/>
+                <ipxact:externalPortReference portRef="rwds"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.dq.7:0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="dq">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>7</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+                <ipxact:externalPortReference portRef="dq">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>7</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.init_done</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="init_done"/>
+                <ipxact:externalPortReference portRef="init_done"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.debug.19:0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="debug">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>19</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+                <ipxact:externalPortReference portRef="debug">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>19</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.trig</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="trig"/>
+                <ipxact:externalPortReference portRef="trig"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>hyper.reset_n</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="hyper" portRef="reset_n"/>
+                <ipxact:externalPortReference portRef="reset_n"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+    </ipxact:adHocConnections>
+</ipxact:design>

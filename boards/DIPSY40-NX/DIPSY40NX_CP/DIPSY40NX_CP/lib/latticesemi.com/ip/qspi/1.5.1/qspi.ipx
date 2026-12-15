@@ -1,0 +1,19 @@
+<?xml version="1.0" ?>
+<RadiantModule architecture="jd5s00" date="2026 12 14 10:34:13" device="LFD2NX-40" device_int="jd5s30" display_module="QSPI Flash Controller" display_vendor="latticesemi.com" family="LFD2NX" gen_platform="Propel" gen_platform_version="2026.1.0.2606162255" generator="ipgen" library="ip" module="qspi_flash_controller" name="qspi" operation="Commercial" package="CABGA196" package_int="CABGA196" partnumber="LFD2NX-40-7BG196C" source_format="Verilog" speed="7_High-Performance_1.0V" speed_int="10" vendor="latticesemi.com" version="1.5.1">
+ <Package>
+  <File modified="2026 12 14 10:34:13" name="rtl/qspi_bb.v" type="black_box_verilog"/>
+  <File modified="2026 12 14 10:34:13" name="qspi.cfg" type="cfg"/>
+  <File modified="2026 12 14 10:34:13" name="misc/qspi_tmpl.v" type="template_verilog"/>
+  <File modified="2026 12 14 10:34:13" name="misc/qspi_tmpl.vhd" type="template_vhdl"/>
+  <File modified="2026 12 14 10:34:13" name="rtl/qspi.v" type="top_level_verilog"/>
+  <File modified="2026 12 14 10:34:13" name="constraints/qspi.ldc" type="timing_constraints"/>
+  <File modified="2026 12 14 10:34:13" name="testbench/dut_params.v" type="dependency_file"/>
+  <File modified="2026 12 14 10:34:13" name="testbench/dut_inst.v" type="dependency_file"/>
+  <File modified="2026 12 14 10:34:13" name="component.xml" type="IP-XACT_component"/>
+  <File modified="2026 12 14 10:34:13" name="design.xml" type="IP-XACT_design"/>
+  <File modified="2026 06 22 12:33:45" name="testbench/readme.txt" type="testbench"/>
+  <File modified="2026 06 22 12:33:45" name="testbench/tb_top.v" type="testbench_verilog"/>
+  <File modified="2026 06 22 12:33:45" name="driver/qspi_flash_cntl.c" type="driver_source"/>
+  <File modified="2026 06 22 12:33:45" name="driver/qspi_flash_cntl.h" type="driver_header"/>
+ </Package>
+</RadiantModule>

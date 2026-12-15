@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<propelProject>
+    <builder-resource>
+        <socProject sbxfile="./DIPSY40NX_CP/DIPSY40NX_CP.sbx" />
+        <verifyProject sbxfile="./verification/DIPSY40NX_CP_v.sbx" />
+    </builder-resource>
+    <builderInfo version="2026.1.0.2606162255" />
+</propelProject>

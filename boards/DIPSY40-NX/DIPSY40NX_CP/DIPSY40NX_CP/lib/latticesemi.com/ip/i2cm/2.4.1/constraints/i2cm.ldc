@@ -1,0 +1,26 @@
+set device "LFD2NX-40"
+set device_int "jd5s30"
+set package "CABGA196"
+set package_int "CABGA196"
+set speed "7_High-Performance_1.0V"
+set speed_int "10"
+set operation "Industrial"
+set family "LFD2NX"
+set architecture "jd5s00"
+set partnumber "LFD2NX-40-7BG196I"
+set WRAPPER_INST "lscc_i2c_master_inst"
+set APB_ENABLE 1
+set REMOVE_TRISTATE 0
+set FAMILY "LFD2NX"
+set FIFO_DEPTH 16
+set FIFO_IMPL "LUT"
+set TX_FIFO_AE_FLAG 2
+set RX_FIFO_AF_FLAG 14
+set SYS_CLOCK_FREQ 18
+set PRESCALER 87
+
+
+ldc_set_port -iobuf {PULLMODE=UP} [get_ports {scl_io}]
+ldc_set_port -iobuf {PULLMODE=UP} [get_ports {sda_io}]
+
+create_clock -name {clk_i} -period 20 [get_ports clk_i]

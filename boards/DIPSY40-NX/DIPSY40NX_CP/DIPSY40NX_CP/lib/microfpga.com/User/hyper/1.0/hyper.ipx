@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<RadiantModule architecture="jd5s00" date="2026 12 14 10:34:11" device="LFD2NX-40" device_int="jd5s30" display_module="OpenMBMC" display_vendor="microfpga.com" family="LFD2NX" gen_platform="Propel" gen_platform_version="2026.1.0.2606162255" generator="ipgen" library="User" module="OpenMBMC" name="hyper" operation="Commercial" package="CABGA196" package_int="CABGA196" partnumber="LFD2NX-40-7BG196C" source_format="Verilog" speed="7_High-Performance_1.0V" speed_int="10" vendor="microfpga.com" version="1.0">
+ <Package>
+  <File modified="2026 12 14 10:34:10" name="rtl/hyper_bb.v" type="black_box_verilog"/>
+  <File modified="2026 12 14 10:34:10" name="hyper.cfg" type="cfg"/>
+  <File modified="2026 12 14 10:34:10" name="misc/hyper_tmpl.v" type="template_verilog"/>
+  <File modified="2026 12 14 10:34:10" name="misc/hyper_tmpl.vhd" type="template_vhdl"/>
+  <File modified="2026 12 14 10:34:10" name="rtl/hyper.v" type="top_level_verilog"/>
+  <File modified="2026 12 14 10:34:11" name="component.xml" type="IP-XACT_component"/>
+  <File modified="2026 12 14 10:34:10" name="design.xml" type="IP-XACT_design"/>
+ </Package>
+</RadiantModule>

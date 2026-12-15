@@ -1,0 +1,37 @@
+<?xml version="1.0" ?>
+<RadiantModule architecture="jd5s00" date="2026 12 14 14:11:20" device="LFD2NX-40" device_int="jd5s30" display_module="RISC-V MC" display_vendor="latticesemi.com" family="LFD2NX" gen_platform="Propel" gen_platform_version="2026.1.1.2609180234" generator="ipgen" library="ip" module="riscv_mc" name="cpu0" operation="Industrial" package="CABGA196" package_int="CABGA196" partnumber="LFD2NX-40-7BG196I" source_format="Verilog" speed="7_High-Performance_1.0V" speed_int="10" vendor="latticesemi.com" version="2.9.0">
+ <Package>
+  <File modified="2026 12 14 14:11:19" name="rtl/cpu0_bb.sv" type="black_box_verilog"/>
+  <File modified="2026 12 14 14:11:19" name="cpu0.cfg" type="cfg"/>
+  <File modified="2026 12 14 14:11:19" name="misc/cpu0_tmpl.sv" type="template_verilog"/>
+  <File modified="2026 12 14 14:11:19" name="misc/cpu0_tmpl.vhd" type="template_vhdl"/>
+  <File modified="2026 12 14 14:11:20" name="rtl/cpu0.sv" type="top_level_system_verilog"/>
+  <File modified="2026 12 14 14:11:20" name="testbench/dut_params.v" type="dependency_file"/>
+  <File modified="2026 12 14 14:11:20" name="testbench/dut_inst.v" type="dependency_file"/>
+  <File modified="2026 12 14 14:11:20" name="component.xml" type="IP-XACT_component"/>
+  <File modified="2026 12 14 14:11:20" name="design.xml" type="IP-XACT_design"/>
+  <File modified="2025 03 06 09:23:38" name="testbench/bht_ini.bin" type="testbench"/>
+  <File modified="2025 03 06 09:23:37" name="testbench/bht_ini_53.bin" type="testbench"/>
+  <File modified="2024 08 14 00:59:42" name="testbench/cache_update.py" type="testbench"/>
+  <File modified="2024 08 14 00:59:42" name="testbench/cpu0.yaml" type="testbench"/>
+  <File modified="2024 08 14 00:59:42" name="testbench/reginit.bin" type="testbench"/>
+  <File modified="2024 08 14 00:59:37" name="driver/cache.c" type="driver_source"/>
+  <File modified="2024 08 14 00:59:37" name="driver/cache.h" type="driver_header"/>
+  <File modified="2025 10 24 02:54:42" name="driver/crt0.S" type="driver"/>
+  <File modified="2024 08 14 00:59:37" name="driver/exit.c" type="driver_source"/>
+  <File modified="2025 09 26 03:08:28" name="driver/hal.h" type="driver_header"/>
+  <File modified="2024 08 14 00:59:37" name="driver/interrupt.c" type="driver_source"/>
+  <File modified="2024 08 14 00:59:37" name="driver/interrupt.h" type="driver_header"/>
+  <File modified="2024 08 14 00:59:37" name="driver/iob.c" type="driver_source"/>
+  <File modified="2024 08 14 00:59:37" name="driver/iob.h" type="driver_header"/>
+  <File modified="2024 08 14 00:59:37" name="driver/pic.c" type="driver_source"/>
+  <File modified="2024 09 23 00:48:31" name="driver/pic.h" type="driver_header"/>
+  <File modified="2024 08 14 00:59:37" name="driver/reg_access.c" type="driver_source"/>
+  <File modified="2024 08 14 00:59:37" name="driver/reg_access.h" type="driver_header"/>
+  <File modified="2025 10 24 02:54:55" name="driver/stack.h" type="driver_header"/>
+  <File modified="2025 04 17 07:40:14" name="driver/timer.c" type="driver_source"/>
+  <File modified="2024 08 14 00:59:37" name="driver/timer.h" type="driver_header"/>
+  <File modified="2025 10 24 02:55:05" name="driver/util.c" type="driver_source"/>
+  <File modified="2025 10 24 02:55:19" name="driver/util.h" type="driver_header"/>
+ </Package>
+</RadiantModule>

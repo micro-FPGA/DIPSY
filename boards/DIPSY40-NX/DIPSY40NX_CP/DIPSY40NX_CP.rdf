@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RadiantProject version="4.2" radiant="2026.1.1.229.0" title="DIPSY40NX_CP" device="LFD2NX-40-7BG196C" performance_grade="7_High-Performance_1.0V" family_int="jd5s00" device_int="jd5s30" package_int="CABGA196" operation_int="COM" speed_int="10" default_implementation="impl_1">
+    <Options/>
+    <Implementation title="impl_1" dir="impl_1" description="impl_1" synthesis="synplify" default_strategy="Strategy1">
+        <Options def_top="DIPSY40NX_CP">
+            <Option name="include path" value="."/>
+            <Option name="top" value="DIPSY40NX_CP"/>
+        </Options>
+        <Source name="DIPSY40NX_CP/DIPSY40NX_CP.vhd" type="VHDL" type_short="VHDL">
+            <Options top_module="DIPSY40NX_CP"/>
+        </Source>
+        <Source name="DIPSY40NX_CP/lib/latticesemi.com/ip/system0/2.6.0/system0.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="DIPSY40NX_CP/lib/latticesemi.com/ip/uart0/1.4.0/uart0.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="DIPSY40NX_CP/lib/latticesemi.com/module/apb0/1.4.0/apb0.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="DIPSY40NX_CP/lib/latticesemi.com/module/osc0/1.4.0/osc0.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="DIPSY40NX_CP/lib/latticesemi.com/module/ahbl0/1.5.0/ahbl0.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="DIPSY40NX_CP/lib/latticesemi.com/ip/qspi/1.5.1/qspi.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="DIPSY40NX_CP/lib/latticesemi.com/module/ahbl0_0/1.5.0/ahbl0_0.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="DIPSY40NX_CP/lib/latticesemi.com/ip/cpu0/2.9.0/cpu0.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="DIPSY40NX_CP/lib/latticesemi.com/ip/gpio0/1.7.0/gpio0.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="DIPSY40NX_CP/lib/latticesemi.com/module/pll0/1.9.1/pll0.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="DIPSY40NX_CP/lib/latticesemi.com/ip/system0_0/2.6.0/system0_0.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="DIPSY40NX_CP/lib/latticesemi.com/module/ahbl2apb0/1.2.0/ahbl2apb0.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="DIPSY40NX_CP/lib/microfpga.com/User/hyper/1.0.1/hyper.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="DIPSY40NX_CP/lib/latticesemi.com/ip/i2cm/2.4.1/i2cm.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="DIPSY40NX_CP/lib/gluelogics/i2c_eeprom_slave/i2c_eeprom_slave.vhd" type="VHDL" type_short="VHDL">
+            <Options/>
+        </Source>
+        <Source name="source/impl_1.xcf" type="Programming Project File" type_short="Programming">
+            <Options/>
+        </Source>
+        <Source name="top.pdc" type="Physical Constraints File" type_short="PDC">
+            <Options/>
+        </Source>
+    </Implementation>
+    <Strategy name="Strategy1" file="DISPSY40NX_SoC1.sty"/>
+</RadiantProject>

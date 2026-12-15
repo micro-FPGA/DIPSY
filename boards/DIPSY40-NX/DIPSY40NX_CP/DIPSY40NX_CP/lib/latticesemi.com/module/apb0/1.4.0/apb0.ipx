@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<RadiantModule architecture="jd5s00" date="2026 12 14 14:09:52" device="LFD2NX-40" device_int="jd5s30" display_module="APB Interconnect" display_vendor="latticesemi.com" family="LFD2NX" gen_platform="Propel" gen_platform_version="2026.1.1.2609180234" generator="ipgen" library="module" module="apb_interconnect" name="apb0" operation="Industrial" package="CABGA196" package_int="CABGA196" partnumber="LFD2NX-40-7BG196I" source_format="Verilog" speed="7_High-Performance_1.0V" speed_int="10" vendor="latticesemi.com" version="1.4.0">
+ <Package>
+  <File modified="2026 12 14 14:09:52" name="rtl/apb0_bb.v" type="black_box_verilog"/>
+  <File modified="2026 12 14 14:09:52" name="apb0.cfg" type="cfg"/>
+  <File modified="2026 12 14 14:09:52" name="misc/apb0_tmpl.v" type="template_verilog"/>
+  <File modified="2026 12 14 14:09:52" name="misc/apb0_tmpl.vhd" type="template_vhdl"/>
+  <File modified="2026 12 14 14:09:52" name="rtl/apb0.v" type="top_level_verilog"/>
+  <File modified="2026 12 14 14:09:52" name="component.xml" type="IP-XACT_component"/>
+  <File modified="2026 12 14 14:09:52" name="design.xml" type="IP-XACT_design"/>
+ </Package>
+</RadiantModule>
