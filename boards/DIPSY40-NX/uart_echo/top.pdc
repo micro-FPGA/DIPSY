@@ -1,0 +1,5 @@
+ldc_set_location -site {D2} [get_ports rxd]
+ldc_set_location -site {B1} [get_ports txd]
+ldc_set_location -site {A7} [get_ports R]
+ldc_set_location -site {A8} [get_ports G]
+ldc_set_location -site {B8} [get_ports B]

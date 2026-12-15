@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RadiantProject version="4.2" radiant="2025.2.0.48.0" title="uart_echo" device="LFD2NX-40-7BG196C" performance_grade="7_High-Performance_1.0V" family_int="jd5s00" device_int="jd5s30" package_int="CABGA196" operation_int="COM" speed_int="10" default_implementation="impl_1">
+    <Options/>
+    <Implementation title="impl_1" dir="impl_1" description="impl_1" synthesis="lse" default_strategy="Strategy1">
+        <Options def_top="passthrough"/>
+        <Source name="source/impl_1/uart_echo.vhd" type="VHDL" type_short="VHDL">
+            <Options top_module="passthrough"/>
+        </Source>
+        <Source name="source/impl_1.xcf" type="Programming Project File" type_short="Programming">
+            <Options/>
+        </Source>
+        <Source name="top.pdc" type="Physical Constraints File" type_short="PDC">
+            <Options/>
+        </Source>
+    </Implementation>
+    <Strategy name="Strategy1" file="uart_echo1.sty"/>
+</RadiantProject>
