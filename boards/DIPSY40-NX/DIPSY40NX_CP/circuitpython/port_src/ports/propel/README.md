@@ -29,7 +29,7 @@ CircuitPython port for SoCs built in Lattice Propel Builder around the
 | GPIO | `0x10000000` | 3 bits: red, blue, green (low = on) |
 | UART | `0x10000400` | 115200 8N1, IRQ 1 |
 | HyperRAM (OpenMBMC) | `0x10800000` | 8 MB, AHB-L |
-| I2C controller (i2cm) | `0x11000000` | APB, 18 MHz; SCL pin E10, SDA pin B10 |
+| I2C controller (i2cm) | `0x10000800` | APB slave 2 (keep GPIO/UART/I2C one contiguous window), 18 MHz; SCL pin E10, SDA pin B10 |
 | riscv_mc PIC / timer | `0xFFFF0000` | mtime at +0x400 |
 
 Clocks: pll0 clkop 90 MHz (CPU, AHB, mtime) and clkos 18 MHz (APB: UART,

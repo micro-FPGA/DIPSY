@@ -246,6 +246,7 @@ Needs `pip install pyserial`.
 | `SPI flash not responding` at boot | QSPI controller missing or moved; check `PROPEL_QSPI_BASE`. |
 | `Zugriff verweigert` / access denied on COM18 | Another terminal holds the port. |
 | `wsl` path errors from Git Bash | Prefix the command with `MSYS_NO_PATHCONV=1`. |
+| Copied or checked-out Propel project can't find the `.cfg` files of `cpu0`, `system0`, `system0_0` | The project's top folder was renamed. Keep it named `DIPSY40NX_CP` when copying; the parent path can change. |
 
 **Do not change the QSPI address handling** in `propel_qspi.c` without
 verifying by reads first: the controller needs the 24-bit flash address as
