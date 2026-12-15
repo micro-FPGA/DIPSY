@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RadiantProject version="4.2" radiant="2026.1.1.229.0" title="BibleOracle" device="LFD2NX-40-7BG196C" performance_grade="7_High-Performance_1.0V" family_int="jd5s00" device_int="jd5s30" package_int="CABGA196" operation_int="COM" speed_int="10" default_implementation="impl_1">
+    <Options/>
+    <Implementation title="impl_1" dir="impl_1" description="impl_1" synthesis="synplify" default_strategy="Strategy1">
+        <Options def_top="BibleOracle">
+            <Option name="include path" value="."/>
+            <Option name="stop_if_timing_error" value="0"/>
+            <Option name="top" value="BibleOracle"/>
+        </Options>
+        <Source name="src/bible_oracle_pkg.vhd" type="VHDL" type_short="VHDL">
+            <Options/>
+        </Source>
+        <Source name="src/uart_tx.vhd" type="VHDL" type_short="VHDL">
+            <Options/>
+        </Source>
+        <Source name="src/bin2bcd.vhd" type="VHDL" type_short="VHDL">
+            <Options/>
+        </Source>
+        <Source name="src/BibleOracle.vhd" type="VHDL" type_short="VHDL">
+            <Options top_module="BibleOracle"/>
+        </Source>
+        <Source name="source/impl_1.xcf" type="Programming Project File" type_short="Programming">
+            <Options/>
+        </Source>
+        <Source name="top.pdc" type="Physical Constraints File" type_short="PDC">
+            <Options/>
+        </Source>
+    </Implementation>
+    <Strategy name="Strategy1" file="BibleOracle1.sty"/>
+</RadiantProject>
